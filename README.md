@@ -2,8 +2,9 @@
 
 <img src="https://i.imgur.com/0dDtVjA.jpeg" width="800" height="450" alt="TruckProfisave">
 
+## Euro Truck Simulator 2 & American Truck Simulator Backup Tool
+
 # [PORTUGUÊS] 
-## TruckProfisave - Euro Truck Simulator 2 & American Truck Simulator Backup Tool
 
 O **TruckProfisave** é a ferramenta desenvolvida para simplificar e blindar a gestão do progresso dos seus jogos de caminhão favoritos. Chega de sofrer com arquivos corrompidos ou saves perdidos na correria das estradas virtuais!
 
@@ -30,8 +31,9 @@ Espero que curta, pois fiz com muito carinho para nós, caminhoneiros virtuais. 
 
 ---
 
+## Euro Truck Simulator 2 & American Truck Simulator Backup Tool
+
 # [ENGLISH]
-## TruckProfisave - Euro Truck Simulator 2 & American Truck Simulator Backup Tool
 
 **TruckProfisave** It is the tool designed to simplify and safeguard the progress management of your favorite truck games. No more worrying about corrupted files or lost saves while racing along virtual roads!
 
