@@ -1,6 +1,6 @@
 # TruckProfisave - ETS2 & ATS Backup
 
-<img src="https://i.imgur.com/0dDtVjA.jpeg" width="800" height="450" alt="TruckProfisave">
+![TruckProfisave](Assets/truckprosave.jpg)
 
 ## Euro Truck Simulator 2 & American Truck Simulator Backup Tool
 
